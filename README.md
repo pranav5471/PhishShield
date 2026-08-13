@@ -27,4 +27,4 @@ python run_test.py
 
 
 #Outcome
-<img width="1888" height="968" alt="Screenshot 2026-08-13 192349" src="https://github.com/user-attachments/assets/fa44d684-47f8-4e31-89c4-dbcadbab1f0f" />
+![PhishShield SOC Dashboard](https://github.com/user-attachments/assets/fa44d684-47f8-4e31-89c4-dbcadbab1f0f)
