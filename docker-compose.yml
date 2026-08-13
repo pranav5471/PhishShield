@@ -1,0 +1,5 @@
+services:
+  phishshield:
+    build: .
+    container_name: phishshield
+    restart: "no"
