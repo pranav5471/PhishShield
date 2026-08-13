@@ -25,6 +25,6 @@ pip install -r requirements.txt
 # Run simulation test suite
 python run_test.py
 
-
+```
 #Outcome
 ![PhishShield SOC Dashboard](https://github.com/user-attachments/assets/fa44d684-47f8-4e31-89c4-dbcadbab1f0f)
